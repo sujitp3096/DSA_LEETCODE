@@ -27,6 +27,7 @@
 | [0027-remove-element](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0088-merge-sorted-array) |
+| [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
@@ -49,6 +50,7 @@
 | [0002-add-two-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0043-multiply-strings) |
+| [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3360-stone-removal-game) |
@@ -61,6 +63,7 @@
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String
 |  |
@@ -161,4 +164,8 @@
 | ------- |
 | [0183-customers-who-never-order](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0197-rising-temperature) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
