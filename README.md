@@ -10,6 +10,7 @@
 | [0027-remove-element](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -34,6 +35,7 @@
 | ------- |
 | [0015-3sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
@@ -51,6 +53,7 @@
 | [0007-reverse-integer](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0043-multiply-strings) |
 | [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3360-stone-removal-game) |
@@ -64,6 +67,7 @@
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String
 |  |
@@ -159,6 +163,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 ## Database
 |  |
 | ------- |
@@ -168,4 +173,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
