@@ -36,6 +36,7 @@
 | [0015-3sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0389-find-the-difference) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
@@ -68,6 +69,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0389-find-the-difference) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String
 |  |
@@ -75,6 +77,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0043-multiply-strings](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0043-multiply-strings) |
+| [0389-find-the-difference](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0389-find-the-difference) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Sliding Window
@@ -177,4 +180,5 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
