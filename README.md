@@ -56,6 +56,7 @@
 | [0043-multiply-strings](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0043-multiply-strings) |
 | [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0367-valid-perfect-square) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3360-stone-removal-game) |
@@ -169,6 +170,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0367-valid-perfect-square) |
 ## Database
 |  |
 | ------- |
