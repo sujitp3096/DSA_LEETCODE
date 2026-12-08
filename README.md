@@ -11,6 +11,7 @@
 | [0035-search-insert-position](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
+| [0643-maximum-average-subarray-i](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -89,6 +90,7 @@
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0643-maximum-average-subarray-i](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
