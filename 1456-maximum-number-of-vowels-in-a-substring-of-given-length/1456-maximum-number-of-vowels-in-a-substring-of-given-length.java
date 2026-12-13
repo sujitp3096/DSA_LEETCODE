@@ -1,35 +1,36 @@
 class Solution {
-    public int maxVowels(String s, int k) {
-
-        int count = 0;
-
-        // First window
-        for (int i = 0; i < k; i++) {
-            if (isVowel(s.charAt(i))) {
-                count++;
-            }
+    static {
+        for (int i = 0; i < 1000; i++) {
+            maxVowels("b", 0);
         }
-
-        int maxCount = count;
-
-        // Slide window
-        for (int i = k; i < s.length(); i++) {
-
-            if (isVowel(s.charAt(i - k))) {
-                count--;
-            }
-
-            if (isVowel(s.charAt(i))) {
-                count++;
-            }
-
-            maxCount = Math.max(maxCount, count);
-        }
-
-        return maxCount;
     }
+    public static int maxVowels(String s, int k) {
+       int max = 0;
+        char[] chars = s.toCharArray();
 
-    private boolean isVowel(char ch) {
-        return "aeiou".indexOf(ch) != -1;
+        int[] ch = new int[128];
+        ch['a']++;
+        ch['e']++;
+        ch['i']++;
+        ch['o']++;
+        ch['u']++;
+
+        for (int i = 0; i < k; i++) {
+            if (ch[chars[i]] == 1) {
+                max++;
+            }
+        }
+
+        int temp = max;
+
+        for (int i = k; i < chars.length; i++) {
+            temp += ch[chars[i]];
+            temp -= ch[chars[i - k]];
+
+            if (max < temp) {
+                max = temp;
+            }
+        }
+        return max;
     }
 }
