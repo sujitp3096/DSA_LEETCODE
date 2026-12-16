@@ -17,6 +17,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
+| [1470-shuffle-the-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1672-richest-customer-wealth](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1672-richest-customer-wealth) |
