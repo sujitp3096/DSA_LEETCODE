@@ -7,12 +7,10 @@ class Solution {
 
         int max = 0;
 
-        // Find maximum candies
         for (int candy : candies) {
             max = Math.max(max, candy);
         }
 
-        // Check each kid
         for (int candy : candies) {
             if (candy + extraCandies >= max) {
                 result.add(true);
