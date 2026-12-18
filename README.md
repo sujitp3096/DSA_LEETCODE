@@ -20,6 +20,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1672-richest-customer-wealth](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -68,6 +69,7 @@
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0367-valid-perfect-square) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
+| [1512-number-of-good-pairs](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -82,6 +84,7 @@
 | [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0389-find-the-difference) |
+| [1512-number-of-good-pairs](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String
 |  |
@@ -214,4 +217,8 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1672-richest-customer-wealth) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
