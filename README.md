@@ -39,6 +39,7 @@
 | [0088-merge-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -95,6 +96,7 @@
 | [0043-multiply-strings](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0043-multiply-strings) |
 | [0344-reverse-string](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1208-get-equal-substrings-within-budget) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -146,6 +148,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0392-is-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Tree
 |  |
