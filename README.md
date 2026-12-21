@@ -14,6 +14,7 @@
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0605-can-place-flowers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
@@ -202,6 +203,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0367-valid-perfect-square) |
+| [0704-binary-search](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1208-get-equal-substrings-within-budget) |
 ## Database
