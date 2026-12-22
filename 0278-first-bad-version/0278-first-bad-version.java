@@ -14,6 +14,7 @@ public class Solution extends VersionControl {
             if (isBadVersion(mid)) right = mid;
          
             else left = mid + 1;
+            
         }
 
         return left;
