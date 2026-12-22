@@ -202,6 +202,7 @@
 | [0035-search-insert-position](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
@@ -228,4 +229,8 @@
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1512-number-of-good-pairs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
