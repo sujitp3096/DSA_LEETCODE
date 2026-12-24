@@ -10,6 +10,7 @@
 | [0027-remove-element](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0088-merge-sorted-array) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0605-can-place-flowers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0605-can-place-flowers) |
@@ -200,6 +201,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0035-search-insert-position) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0278-first-bad-version) |
