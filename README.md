@@ -43,6 +43,7 @@
 | [0344-reverse-string](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0876-middle-of-the-linked-list](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
@@ -63,6 +64,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0002-add-two-numbers) |
+| [0876-middle-of-the-linked-list](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 ## Math
 |  |
 | ------- |
