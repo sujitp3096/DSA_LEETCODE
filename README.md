@@ -72,6 +72,7 @@
 | [0007-reverse-integer](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0043-multiply-strings) |
 | [0202-happy-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0367-valid-perfect-square) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
@@ -177,11 +178,13 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0258-add-digits) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0043-multiply-strings) |
+| [0258-add-digits](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0258-add-digits) |
 | [3360-stone-removal-game](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/3360-stone-removal-game) |
 ## String Matching
 |  |
