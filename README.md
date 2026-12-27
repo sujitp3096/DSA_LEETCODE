@@ -75,6 +75,7 @@
 | [0258-add-digits](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0441-arranging-coins) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1512-number-of-good-pairs](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -212,6 +213,7 @@
 | [0278-first-bad-version](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0374-guess-number-higher-or-lower) |
+| [0441-arranging-coins](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sujitp3096/DSA_LEETCODE/tree/master/1208-get-equal-substrings-within-budget) |
